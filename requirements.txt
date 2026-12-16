@@ -1,0 +1,4 @@
+requests>=2.32
+beautifulsoup4>=4.12
+edge-tts>=7.2
+pywebview>=5.0
