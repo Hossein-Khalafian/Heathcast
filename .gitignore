@@ -7,3 +7,4 @@ venv/
 !.env.example
 *.log
 logo.png.png
+HeathCast.bat
